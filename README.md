@@ -17,6 +17,18 @@
 
 ---
 
+## 界面预览
+
+设置主界面（项目、主题、悬浮窗与自动归类等）：
+
+![设置主界面](assets/screenshots/main.png)
+
+两个项目的拖拽归档小窗（支持双项目并行、预览改目标、撤销回退）：
+
+![拖拽归档小窗](assets/screenshots/drop_windows.png)
+
+---
+
 ## 下载与运行
 
 1. 下载成品：[Desktop-File-Archiver_v1.0.0.zip](https://github.com/linlin3049/Desktop-File-Archiver/releases/download/v1.0.0/Desktop-File-Archiver_v1.0.0.zip)（约 15 MB，Windows 10/11 64 位），解压后双击 exe 运行，无需安装 Python。源码 zip 见 [Releases](https://github.com/linlin3049/Desktop-File-Archiver/releases/latest) 页面底部或仓库右上角「Code → Download ZIP」。
