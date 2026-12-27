@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+build/pyinstaller/
+build/*.spec
+dist/
+*.db
+*.db.bak*
+*.log
+*.tmp
+.DS_Store
