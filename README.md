@@ -19,7 +19,7 @@
 
 ## 下载与运行
 
-1. 下载 `dist/桌面文件归档助手.exe`（约 15 MB，Windows 10/11 64 位），双击运行，无需安装 Python。
+1. 到 [Releases](https://github.com/linlin3049/Desktop-File-Archiver/releases/latest) 下载 `桌面文件归档助手_v1.0.0.zip`（约 15 MB，Windows 10/11 64 位），解压后双击 exe 运行，无需安装 Python。
 2. 首次使用：在设置页「归档项目」点「＋ 新增项目」，填名称并选归档根目录。
 3. 在「主题设置」开启「显示此窗口」呼出悬浮小窗；需要定时归档时在「自动归类」添加任务。
 
@@ -71,7 +71,8 @@ Desktop-File-Archiver/
 │   ├── app.ico              # 应用图标
 │   └── skins/header_bands/  # 5 张顶栏横幅
 ├── build/app.ico            # 打包用图标
-├── dist/桌面文件归档助手.exe # v1.0.0 成品
 ├── requirements.txt
 └── README.md
 ```
+
+成品 exe 不放在源码里，请从 [Releases](https://github.com/linlin3049/Desktop-File-Archiver/releases/latest) 下载 zip。
